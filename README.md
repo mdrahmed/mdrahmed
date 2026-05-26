@@ -1,10 +1,8 @@
 - 👋 Hi, I’m @mdrahmed
-- 👀 I’m interested in security, privacy, Cyber-physical systems, LLVM, Software Development
-- 🌱 I’m currently working in a reasearch project trying to build a new logging system that will be able to detect APT attacks in industry floors.
-- 📫 I’m looking to collaborate on any security, cyber-physical system or, software development project. It would be great if we need to work with the LLVM for the project. Currently, there are only a few repos in here. But I did some really cool things with LLVM present here as private. 
-Like, adding code in runtime, modify code.
+- 👀 I’m interested in security, privacy, program analysis etc
+- 🌱 I’m currently working in a reasearch project trying to build a new fuzzing methodology to discover hidden bugs in ICS.
+- 📫 I’m looking to collaborate on any program analysis, security, privacy or SWE project.
  
-If you need to talk about that then simply email me, I will get back to you.
 
 <!---
 mdrahmed/mdrahmed is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
