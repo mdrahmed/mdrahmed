@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @mdrahmed
-- 👀 I’m interested in security, privacy, program analysis etc
+- 👀 I’m interested in security, privacy, ML, AI, program analysis etc
 - 🌱 I’m currently working in a reasearch project trying to build a new fuzzing methodology to discover hidden bugs in ICS.
 - 📫 I’m looking to collaborate on any program analysis, security, privacy or SWE project.
  
